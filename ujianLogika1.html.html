@@ -1,0 +1,59 @@
+
+<html>
+<head>
+  <title>Ulangan</title>
+</head>
+<body>
+
+<script>
+  let A = parseInt(prompt("Masukan Jumlah Pembeli"));
+  let hargaBuku = 5000;
+  let jumlahBuku1 = 300;
+  let jumlahBuku2 = 250;
+  for (let i = 1; i <= A; i++) {
+    console.log(`Pembeli ke- ${i}`);
+  }
+
+  console.log("\n==== REKAPAN ====");
+  
+  
+  const total =
+    (jumlahBuku1 * hargaBuku) +
+    (jumlahBuku2 * hargaBuku);
+
+  console.log(`Total pendapatan: Rp${total.toLocaleString('id-ID')}`);
+
+  const rata = total / A;
+  console.log(`Rata-rata: Rp${rata.toLocaleString('id-ID')}`);
+
+  let keuntunganBuku1 = 0;
+
+ if (jumlahBuku1 >= 200) {
+  keuntunganBuku1 = jumlahBuku1 * hargaBuku * 0.85;
+} else if (jumlahBuku1 >= 100) {
+  keuntunganBuku1 = jumlahBuku1 * hargaBuku * 0.95;
+} else {
+  keuntunganBuku1 = jumlahBuku1 * hargaBuku;
+}
+
+  console.log(`Total setelah diskon Buku 1: Rp${keuntunganBuku1.toLocaleString('id-ID')}`);
+  let keuntunganBuku2 = 0;
+
+  if (jumlahBuku2 >= 200) {
+    keuntunganBuku2 = jumlahBuku2 * hargaBuku * 0.93;
+  } else if (jumlahBuku2 >= 150) {
+    keuntunganBuku2 = jumlahBuku2 * hargaBuku * 0.83;
+  } else {
+    keuntunganBuku2 = jumlahBuku2 * hargaBuku * 0.73;
+  }
+
+  console.log(`Total setelah diskon Buku 2: Rp${keuntunganBuku2.toLocaleString('id-ID')}`);
+  
+  
+     
+
+     
+</script>
+
+</body>
+</html>
